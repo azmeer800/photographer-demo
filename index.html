@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Hour Photography - Wedding & Portrait Photographer in Los Angeles, CA</title>
+<meta name="description" content="Golden Hour Photography, Los Angeles CA. Wedding photography from $1,900, family and portrait sessions from $350, full online galleries and fine-art albums. See the work, check your date. Call (310) 555-0142.">
+<style>
+  :root{
+    --char:#1c1a17; --char2:#26231e; --char3:#37332b;
+    --gold:#b98a2f; --gold2:#d3a24a;
+    --paper:#f7f3ec; --white:#fff; --ink:#24211c; --soft:#6f6a5e; --line:#e4ddd0;
+    --cream:#efe8da;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);
+    font-family:Georgia,"Times New Roman",serif;
+    line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:"Playfair Display",Georgia,serif;letter-spacing:.01em;line-height:1.15;font-weight:700}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .tag{display:inline-block;background:var(--gold);color:#fff;font-weight:700;font-size:12px;letter-spacing:.22em;text-transform:uppercase;padding:6px 14px;border-radius:3px;font-family:Arial,sans-serif}
+
+  .topbar{background:var(--char);color:#e9e2d2;text-align:center;padding:11px 16px;font-size:15px;letter-spacing:.03em;font-family:Arial,sans-serif}
+  .topbar a{color:var(--gold2);font-weight:700;text-decoration:none;white-space:nowrap}
+
+  header{position:sticky;top:0;z-index:60;background:var(--char);border-bottom:4px solid var(--gold)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+  .brand{color:#fff;text-decoration:none;font-family:"Playfair Display",Georgia,serif;font-size:23px;line-height:1.05}
+  .brand span{color:var(--gold2)}
+  .brand small{display:block;font-family:Arial,sans-serif;font-size:10px;letter-spacing:.3em;color:#c9bfa9;font-weight:700;text-transform:uppercase}
+  .links{display:flex;gap:26px;align-items:center}
+  .links a{color:#e6dfd0;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-family:Arial,sans-serif}
+  .links a:hover{color:#fff}
+  .callbtn{background:var(--gold);color:#fff!important;padding:11px 18px;border-radius:4px}
+  .callbtn:hover{background:var(--gold2)}
+  @media(max-width:820px){.links a:not(.callbtn){display:none}}
+
+  .hero{background:linear-gradient(135deg,var(--char) 55%,var(--char3));color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+  .hero:after{content:"";position:absolute;right:-70px;top:-70px;width:340px;height:340px;border:44px solid rgba(185,138,47,.20);border-radius:50%}
+  .hero h1{font-size:clamp(34px,5.4vw,56px);max-width:760px}
+  .hero h1 span{color:var(--gold2)}
+  .hero p{max-width:620px;color:#ddd5c3;font-size:18px;margin:18px 0 26px}
+  .trustrow{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:30px;font-family:Arial,sans-serif}
+  .trust{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-left:5px solid var(--gold);padding:10px 16px;font-weight:700;font-size:14px;letter-spacing:.04em}
+  .trust b{color:var(--gold2)}
+  .herobtns{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:2;font-family:Arial,sans-serif}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:15px 28px;border-radius:4px;font-size:15px}
+  .btn-o{background:var(--gold);color:#fff}.btn-o:hover{background:var(--gold2)}
+  .btn-g{border:2px solid #fff;color:#fff}.btn-g:hover{background:rgba(255,255,255,.12)}
+
+  section{padding:62px 0}
+  .sec-head{margin-bottom:30px}
+  .sec-head h2{font-size:clamp(26px,3.6vw,38px);color:var(--char)}
+  .sec-head p{color:var(--soft);max-width:640px;margin-top:8px}
+  .sec-head .tag{margin-bottom:12px}
+
+  .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .tile{height:230px;border-radius:4px;position:relative;overflow:hidden}
+  .tile span{position:absolute;left:14px;bottom:12px;color:#fff;font-family:Arial,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+  .t1{background:linear-gradient(160deg,#e8b04b,#b35c33)}
+  .t2{background:linear-gradient(160deg,#7a8b6f,#3f5540)}
+  .t3{background:linear-gradient(160deg,#c98a9a,#7c4a63)}
+  .t4{background:linear-gradient(160deg,#5d7a99,#2f4356)}
+  .t5{background:linear-gradient(160deg,#d9c08a,#96762f)}
+  .t6{background:linear-gradient(160deg,#8a6f9e,#4c3a63)}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .svc{background:var(--white);border:1px solid var(--line);border-top:6px solid var(--char);padding:24px;border-radius:4px}
+  .svc.hot{border-top-color:var(--gold)}
+  .svc h3{font-size:19px;color:var(--char);margin-bottom:6px}
+  .svc p{color:var(--soft);font-size:15px}
+  .price{margin-top:14px;font-family:"Playfair Display",Georgia,serif;font-weight:700;color:var(--gold);font-size:21px}
+  .price small{font-family:Arial,sans-serif;color:var(--soft);font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+  .note{margin-top:18px;background:var(--cream);border-left:6px solid var(--gold);padding:16px 20px;font-size:15px}
+
+  .reviews{background:var(--char);color:#fff}
+  .reviews .sec-head h2{color:#fff}
+  .ratingline{font-size:19px;font-weight:700;margin-bottom:26px;font-family:Arial,sans-serif}
+  .ratingline .stars{color:#ffb02e;letter-spacing:3px;font-size:22px}
+  .rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+  .rev{background:var(--char2);border:1px solid rgba(255,255,255,.14);padding:24px;border-radius:4px}
+  .rev .stars{color:#ffb02e;letter-spacing:2px}
+  .rev p{color:#e0d9c8;margin:10px 0 14px;font-size:15px}
+  .rev b{color:var(--gold2);font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-family:Arial,sans-serif}
+
+  .two{display:grid;grid-template-columns:1.2fr .8fr;gap:26px}
+  @media(max-width:820px){.two{grid-template-columns:1fr}}
+  .panel{background:var(--white);border:1px solid var(--line);border-radius:4px;padding:28px}
+  .panel h3{color:var(--char);font-size:20px;margin-bottom:16px}
+  .areas{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:15px}
+  .areas li:before{content:"✦ ";color:var(--gold);font-weight:900}
+  .info-line{font-size:15px;margin-bottom:14px}
+  .info-line b{display:block;color:var(--char);text-transform:uppercase;font-size:12px;letter-spacing:.16em;margin-bottom:2px;font-family:Arial,sans-serif}
+  .info-line a{color:var(--gold);font-weight:700;text-decoration:none;font-size:19px}
+
+  .formsec{background:var(--cream)}
+  form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){form{grid-template-columns:1fr}}
+  label{font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--char);display:block;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:13px;border:1px solid #cfc6b0;border-radius:4px;font-family:Arial,sans-serif;font-size:15px;background:#fff}
+  textarea{grid-column:1/-1;min-height:96px}
+  button.submit{background:var(--gold);color:#fff;border:none;padding:16px;font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:16px;border-radius:4px;cursor:pointer;grid-column:1/-1}
+  button.submit:hover{background:var(--gold2)}
+  .formnote{grid-column:1/-1;font-family:Arial,sans-serif;font-size:13px;color:var(--soft);text-align:center}
+
+  footer{background:var(--char);color:#bdb29a;padding:44px 0 90px;font-family:Arial,sans-serif;font-size:14px}
+  footer .fbrand{color:#fff;font-family:"Playfair Display",Georgia,serif;font-size:20px;margin-bottom:10px}
+  footer .fbrand span{color:var(--gold2)}
+  footer a{color:var(--gold2);font-weight:700;text-decoration:none}
+  .demoflag{margin-top:22px;border-top:1px solid rgba(255,255,255,.16);padding-top:18px;font-size:13px;color:#8f8672}
+
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--gold);color:#fff;text-align:center;padding:14px;font-family:Arial,sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:16px;text-decoration:none;box-shadow:0 -4px 18px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+
+<div class="topbar">Now taking wedding dates for 2027 - a few Saturdays left for 2026 · <a href="tel:+13105550142">(310) 555-0142</a></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">Golden <span>Hour</span> Photography<small>Weddings · Portraits · Los Angeles</small></a>
+    <nav class="links">
+      <a href="#work">Portfolio</a>
+      <a href="#packages">Packages</a>
+      <a href="#reviews">Kind Words</a>
+      <a href="#enquire" class="callbtn">Check Your Date</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">Los Angeles Photographer</span>
+    <h1>Photos that still feel like <span>the day itself</span>, years later</h1>
+    <p>Golden Hour is a small Los Angeles studio photographing weddings, families and portraits in warm, natural light. No stiff posing, no endless group shots: just honest, beautiful photographs of your people.</p>
+    <div class="trustrow">
+      <div class="trust"><b>300+</b> weddings photographed</div>
+      <div class="trust">Full gallery in <b>3 weeks</b></div>
+      <div class="trust"><b>5.0★</b> from 210+ Google reviews</div>
+      <div class="trust">Two photographers <b>on every wedding</b></div>
+    </div>
+    <div class="herobtns">
+      <a class="btn btn-o" href="#work">See the Work</a>
+      <a class="btn btn-g" href="#enquire">Check Your Date</a>
+    </div>
+  </div>
+</div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Portfolio</span>
+      <h2>Recent work</h2>
+      <p>A taste of the last season. Every wedding and session gets its own full gallery page, so couples and families can share, download and print without watermarks or extra fees.</p>
+    </div>
+    <div class="gal">
+      <div class="tile t1"><span>Weddings</span></div>
+      <div class="tile t2"><span>Engagements</span></div>
+      <div class="tile t3"><span>Families</span></div>
+      <div class="tile t4"><span>Newborn</span></div>
+      <div class="tile t5"><span>Portraits</span></div>
+      <div class="tile t6"><span>Elopements</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="packages">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Packages &amp; Prices</span>
+      <h2>Simple packages, everything included</h2>
+      <p>Every package includes the full edited gallery, print rights, and a private online gallery page. No hidden per-photo charges, ever.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc hot"><h3>Weddings - Full Day</h3><p>Up to 10 hours, two photographers, 600+ edited photos, fine-art album and an engagement mini-session included.</p><div class="price"><small>From</small> $2,900</div></div>
+      <div class="svc"><h3>Weddings - Half Day</h3><p>Up to 5 hours with one photographer, ceremony to first dance, 350+ edited photos in your online gallery.</p><div class="price"><small>From</small> $1,900</div></div>
+      <div class="svc"><h3>Elopements &amp; Micro-Weddings</h3><p>Two hours of coverage for intimate days, courthouse to canyon, with a same-week sneak peek gallery.</p><div class="price"><small>From</small> $850</div></div>
+      <div class="svc"><h3>Family Sessions</h3><p>A relaxed hour at the beach, the park or your home. 60+ edited photos, pets very much included.</p><div class="price"><small>From</small> $350</div></div>
+      <div class="svc"><h3>Newborn Sessions</h3><p>Slow, gentle sessions at home in baby's first two weeks, with parents and siblings welcome in every frame.</p><div class="price"><small>From</small> $425</div></div>
+      <div class="svc"><h3>Portraits &amp; Branding</h3><p>Headshots and personal branding for actors, founders and creatives, studio or on location across LA.</p><div class="price"><small>From</small> $300</div></div>
+    </div>
+    <div class="note"><b>Our promise:</b> sneak peeks within 48 hours, the full gallery within 3 weeks, and every photo edited by hand - never batch-filtered and forgotten.</div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Kind Words</span><h2>Couples and families say</h2></div>
+    <div class="ratingline"><span class="stars">★★★★★</span> 5.0 rating · 210+ verified Google reviews</div>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>"We barely noticed the cameras all day, and then the gallery arrived and we cried at our own wedding. Every photo feels like a still from a film of us."</p><b>Emily &amp; Josh - Malibu</b></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Our toddler never sits still, and somehow every single family photo is sharp, joyful and actually looks like her. Worth every cent."</p><b>The Alvarez Family - Pasadena</b></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Booked for headshots and branding. The session was relaxed, the direction was clear, and my bookings went up the month I changed my photos."</p><b>Danielle K. - Silver Lake</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <div class="sec-head"><span class="tag">Where We Shoot</span><h2>Based in Los Angeles, happy to travel</h2></div>
+    <div class="two">
+      <div class="panel">
+        <h3>Favourite Locations</h3>
+        <ul class="areas">
+          <li>Malibu &amp; El Matador Beach</li><li>Griffith Observatory</li><li>Pasadena City Hall</li><li>The Arts District</li>
+          <li>Santa Monica Pier</li><li>Joshua Tree</li><li>Palm Springs</li><li>Santa Barbara</li>
+          <li>Topanga Canyon</li><li>Downtown LA rooftops</li><li>Orange County</li><li>San Diego</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Studio &amp; Contact</h3>
+        <div class="info-line"><b>Phone</b><a href="tel:+13105550142">(310) 555-0142</a></div>
+        <div class="info-line"><b>Studio</b>1140 N Fairfax Ave, West Hollywood, CA 90046</div>
+        <div class="info-line"><b>Hours</b>Sessions by appointment, 7 days<br>Studio visits Tue-Sat, 10:00am - 5:00pm</div>
+        <div class="info-line"><b>Travel</b>Weddings across California included; further travel quoted at cost.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="formsec" id="enquire">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Enquire</span>
+      <h2>Tell us about your day</h2>
+      <p>Send a few details and we will reply within one working day with availability and a full price guide. Popular Saturdays go 12-18 months ahead.</p>
+    </div>
+    <form onsubmit="event.preventDefault();alert('Thanks! Golden Hour will reply within one working day.');">
+      <div><label for="g-name">Your names</label><input id="g-name" type="text" placeholder="Both names for weddings" required></div>
+      <div><label for="g-phone">Phone</label><input id="g-phone" type="tel" placeholder="(310) 555-0000" required></div>
+      <div><label for="g-svc">What are we photographing?</label>
+        <select id="g-svc"><option>Wedding - full day</option><option>Wedding - half day</option><option>Elopement</option><option>Family session</option><option>Newborn session</option><option>Portraits / branding</option></select></div>
+      <div><label for="g-date">Date (if set)</label><input id="g-date" type="text" placeholder="e.g. 12 June 2027"></div>
+      <textarea placeholder="Tell us the venue or location, the feel you want, and anything else that matters to you."></textarea>
+      <button class="submit" type="submit">Check Availability</button>
+      <div class="formnote">No spam, no pressure. A real reply from the studio, not a sales sequence.</div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">Golden <span>Hour</span> Photography</div>
+    <p>1140 N Fairfax Ave, West Hollywood, CA 90046 · <a href="tel:+13105550142">(310) 555-0142</a></p>
+    <p style="margin-top:6px">Weddings, families and portraits across Los Angeles and California.</p>
+    <div class="demoflag">
+      <p>Concept demo website designed by Azher for photography businesses. Not a real business.</p>
+      <p style="margin-top:4px">Designed by Azher · Malegaon, Maharashtra 423203, India</p>
+    </div>
+  </div>
+</footer>
+
+<a class="sticky-call" href="tel:+13105550142">☎ Tap to Call - (310) 555-0142</a>
+
+</body>
+</html>
